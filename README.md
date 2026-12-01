@@ -1,6 +1,6 @@
 # 方序宋體｜Fangxu Serif TC
 
-[下載 v0.1.0-rc.1](https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.0-rc.1) · [建置與二審](docs/fangxu-delivery.md) · [Kobo／讀墨試讀](docs/fangxu-reader-r1.md)
+[線上試字](https://mruran.github.io/fangxu-serif-tc/) · [下載 v0.1.0-rc.1](https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.0-rc.1) · [建置與二審](docs/fangxu-delivery.md) · [Kobo／讀墨試讀](docs/fangxu-reader-r1.md)
 
 方序宋體由 Adobe 思源宋體 TC 2.003R 衍生。保留完整繁中字集，提供可變 TTF、七個固定字重，以及橫／直排離線對照。這是宋體的排版實驗，不是仿宋重製。字型沿用 [SIL OFL 1.1](OFL.txt)，保留 Adobe 的版權與保留名稱聲明。
 

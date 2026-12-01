@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方序宋體｜Fangxu Serif TC</title><link rel="stylesheet" href="preview/site.css">
+<header><div class="mast"><span>Fangxu Serif TC</span><a href="#downloads">下載字型 ↓</a></div>
+<h1>方序宋體</h1><p>字有方格，文有行序。用同一段文字比較可變字型與固定字重。</p></header>
+<main><section class="controls" aria-label="比較設定">
+<label>書寫方向<select id="direction"><option value="horizontal">橫排</option><option value="vertical">直排</option></select></label>
+<label>正文字級<select id="size"><option>12</option><option selected>16</option></select></label>
+<label>同步字重<select id="named"></select></label>
+<label class="slider">可變字重 <output id="axisLabel" for="axis">400</output><input id="axis" type="range" min="250" max="900" value="400" step="1"></label>
+<button id="demo550" type="button">試看 550</button></section>
+<div class="cards"><article><h2>可變 <small id="leftValue">400</small></h2><div class="tray"><div class="reading" id="vf"></div></div></article>
+<article><h2>靜態 <small id="rightValue">400</small></h2><div class="tray"><div class="reading" id="st"></div></div></article></div>
+<p class="status" id="status" role="status"></p>
+<details open><summary>編輯比較語料</summary><label for="editor">兩欄同步。注音寫作「讀{ㄉㄨˊ}」；獨立兩位數在直排合為一格。</label><textarea id="editor" maxlength="3000" rows="5"></textarea><button id="reset" type="button">還原樣張</button></details>
+<section id="downloads"><h2>我該下載哪一個？</h2><p><strong>只用一般正文</strong>，選靜態 Regular。靜態版一個字重一個檔，可以只下載一檔，也適合不支援可變字型的環境。</p><p><strong>需要多種粗細或 550 這類中間值</strong>，選可變版。一個檔即可在 250–900 之間連續調整。</p><p class="downloads"><a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/FangxuSerifTC-Static-Regular-TTF.zip">靜態 Regular</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/FangxuSerifTC-Static-7-Weights-TTF.zip">靜態七字重</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/FangxuSerifTC-Variable-TTF.zip">可變 TTF</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/FangxuSerifTC-Offline-Web.zip">離線試字頁</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/Fangxu-R1-EPUB3-Trial.zip">EPUB3 試讀</a></p><p><a href="https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.0-rc.1">版本與驗收說明</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/SHA256SUMS.txt">SHA-256 校驗</a>。EPUB 尚待 Kobo／讀墨實機驗收。</p><div id="comparison"></div><p>完整版 TTF 保留上游完整字集。網站 WOFF2 僅含樣張、代表字與可用輸入字元。漢字一格、英數半格與縱中橫由本頁 CSS 套用。</p>
+<div class="tablewrap"><table><thead><tr><th>字重</th><th>網站子集 WOFF2</th><th>完整 TTF（下載包）</th></tr></thead><tbody id="files"></tbody></table></div>
+<p id="fullNote"></p><a href="preview/OFL.txt">Adobe 歸屬與 OFL 1.1</a></section></main>
+<script src="preview/fonts.js"></script><script src="preview/results.js"></script><script src="preview/app.js"></script></html>
