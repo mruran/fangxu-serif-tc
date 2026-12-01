@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>繁中直排宋體｜等寬樣張</title>
+<style>
+@font-face{font-family:ProofSerif;src:url("../upstream/SourceHanSerifTC-Regular.otf") format("opentype")}
+@font-face{font-family:ProofVariable;src:url("../upstream/SourceHanSerifTC-VF.ttf") format("truetype");font-weight:250 900}
+.reading.regular-static,.reading.regular-vf{font-weight:400;font-synthesis:none}
+.reading.regular-vf{font-family:ProofVariable,serif;font-variation-settings:"wght" 400}
+*{box-sizing:border-box}body{margin:0;background:#ede8df;color:#26241f;font:15px/1.55 system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:32px 24px}header{border-bottom:2px solid #81705d;margin-bottom:20px}
+h1{font-size:30px;margin:5px 0}h2{font-size:17px;margin:0 0 8px}header p,.tag{color:#655848}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:#fffdf8;border:1px solid #bcae9b;padding:18px}
+.reading{font-family:ProofSerif,serif;font-size:var(--size);line-height:2;line-break:strict;overflow-wrap:normal}
+.reading p{margin:0 0 .6em}.reading rt{font-size:.55em}.reading.ruby-large rt{font-size:.65em}.reading ruby{white-space:nowrap}
+.horizontal .reading{max-inline-size:25em}.vertical .reading{writing-mode:vertical-rl;text-orientation:mixed;inline-size:18em;max-inline-size:100%;margin-inline-start:auto}
+.vertical ruby{ruby-position:inter-character}.vertical .pair{text-combine-upright:all}
+.gridfit .half{font-feature-settings:"hwid";font-kerning:none;font-variant-ligatures:none}
+.punct-full{ text-spacing-trim:space-all }
+.vertical{overflow-x:auto}.vertical .latin-token{white-space:nowrap}
+.tag{margin:18px 0 7px;font-weight:600}.metrics{position:fixed;inset-inline-start:0;inset-block-start:0;width:1px;height:1px;overflow:hidden;visibility:hidden}.metrics span{display:inline-block}
+@media(max-width:650px){main{padding:18px 12px}.grid{grid-template-columns:minmax(0,1fr)}.vertical .reading{inline-size:22em}}
+</style>
+<main>
+<header><small>思源宋體 TC Regular 2.003｜同一字型，兩種節奏</small><h1>繁中直排宋體：等寬樣張</h1><p>原版保留比例英數；方格版用字型既有半寬字形。直排兩邊都把「12」合進一格，以隔離等寬變因。</p></header>
+<div id="proof"></div>
+<div class="metrics" aria-hidden="true"></div>
+</main>
+<template id="text">
+<p>雨過以後，巷口的書店亮了燈。店主把窗邊的木椅轉向街面，留一個位置給晚來的人。「還有十二頁，」她輕聲說，「讀完再走吧。」</p>
+<p>「她問：『到了嗎？』」（答）《雨後》〈回聲〉。山，水。風；雨：霧！晴？雪、霜……</p>
+<p><ruby>書<rt>ㄕㄨ</rt></ruby>、<ruby>讀<rt>ㄉㄨˊ</rt></ruby>、<ruby>雨<rt>ㄩˇ</rt></ruby>、<ruby>字<rt>ㄗˋ</rt></ruby>、<ruby>的<rt>˙ㄉㄜ</rt></ruby>。第<span class="pair half">12</span>頁，<span class="half latin-token">2026</span> 年，<span class="half latin-token">EPUB 3</span>。</p>
+<p>一二三　口日目　未末　土士　鬱鬥響聽　議體讀。</p>
+</template>
+<script>
+const rubyTrial = new URLSearchParams(location.search).has('ruby');
+const punctTrial = new URLSearchParams(location.search).has('punct');
+const regularTrial = new URLSearchParams(location.search).has('regular');
+let variants = [['original','原版比例英數'],['gridfit','漢字方格・英數半格']];
+if (regularTrial) {
+  document.querySelector('header small').textContent='思源宋體 TC 2.003R';
+  document.querySelector('h1').textContent='方序宋體（暫名）｜Regular 對照';
+  document.querySelector('header p').textContent='左欄靜態、右欄 VF；字重均為 400，注音 65%。';
+  variants = [['regular-static gridfit ruby-large punct-full','靜態 Regular'],['regular-vf gridfit ruby-large punct-full','VF Regular']];
+} else if (punctTrial) {
+  variants = [['punct-auto gridfit ruby-large','預設標點間距'],['punct-full gridfit ruby-large','標點全格']];
+  document.querySelector('header p').textContent='兩欄均用半格英數及 65% 注音，只比較連續標點的預設間距與全格間距。';
+} else if (rubyTrial) {
+  variants = [['ruby-small gridfit','注音 55%'],['ruby-large gridfit','注音 65%']];
+  document.querySelector('header p').textContent='兩邊均用同一字型、漢字方格及英數半格，只比較 55%／65% 的注音大小。';
+}
+for (const size of [12,16]) {
+  const label=document.createElement('p'); label.className='tag'; label.textContent=size+' px';
+  proof.append(label);
+  const group=document.createElement('div'); group.className='grid'; group.style.setProperty('--size',size+'px');
+  for (const direction of ['horizontal','vertical']) for (const [classes, label] of variants) {
+    const card=document.createElement('section');card.className='card '+direction;
+    const title=document.createElement('h2');title.textContent=(direction==='vertical'?'直排':'橫排')+'／'+label;
+    const reading=document.createElement('div');reading.className='reading '+classes;
+    reading.append(document.querySelector('template').content.cloneNode(true));card.append(title,reading);group.append(card);
+  }
+  proof.append(group);
+}
+for (const size of [12,16]) {
+  for (const mode of ['original','gridfit']) {
+    const run=document.createElement('div');run.className='reading '+mode;run.style.setProperty('--size',size+'px');
+    for(const ch of '雨口讀，。12AIM') {const e=document.createElement('span');e.className=/[A-Z0-9]/.test(ch)?'half':'';e.textContent=ch;run.append(e);}
+    document.querySelector('.metrics').append(run);
+  }
+}
+</script>
+</html>
