@@ -12,7 +12,17 @@
 <article><h2>靜態 <small id="rightValue">400</small></h2><div class="tray"><div class="reading" id="st"></div></div></article></div>
 <p class="status" id="status" role="status"></p>
 <details open><summary>編輯比較語料</summary><label for="editor">兩欄同步。注音寫作「讀{ㄉㄨˊ}」；獨立兩位數在直排合為一格。</label><textarea id="editor" maxlength="3000" rows="5"></textarea><button id="reset" type="button">還原樣張</button></details>
+<section hidden class="static-export" id="static-export" aria-labelledby="export-heading">
+<h2 id="export-heading">匯出目前設定為靜態 TTF <small>實驗版</small></h2>
+<p>把目前軸值固定下來，輸出完整字集，不是網頁用的子集。匯出時會載入約 60 MB 的完整來源；首次另需下載約 13 MB 引擎，建議用桌面 Chrome。</p>
+<p>目前軸值：<output id="export-coords"></output></p>
+ <select id="export-face"></select>
+<p><label for="export-source">選取本機可變 TTF（選填）</label> <input id="export-source" type="file" accept=".ttf,font/ttf"></p>
+<p>完整版下載慢時，可先從 <a href="https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.0-rc.1">原 Release</a> 解壓相同款式的完整可變 TTF。檔案和試排文字不會由此工具上傳。</p>
+<p><button id="export-start" type="button">產生完整靜態 TTF</button> <button id="export-cancel" type="button" disabled>取消</button> <a id="export-download" hidden>下載靜態 TTF ZIP</a></p>
+<p id="export-status" role="status" aria-live="polite"></p>
+</section>
 <section id="downloads"><h2>我該下載哪一個？</h2><p><strong>只用一般正文</strong>，選靜態 Regular。靜態版一個字重一個檔，可以只下載一檔，也適合不支援可變字型的環境。</p><p><strong>需要多種粗細或 550 這類中間值</strong>，選可變版。一個檔即可在 250–900 之間連續調整。</p><p class="downloads"><a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/FangxuSerifTC-Static-Regular-TTF.zip">靜態 Regular</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/FangxuSerifTC-Static-7-Weights-TTF.zip">靜態七字重</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/FangxuSerifTC-Variable-TTF.zip">可變 TTF</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/FangxuSerifTC-Offline-Web.zip">離線試字頁</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/Fangxu-R1-EPUB3-Trial.zip">EPUB3 試讀</a></p><p><a href="https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.0-rc.1">版本與驗收說明</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/SHA256SUMS.txt">SHA-256 校驗</a>。EPUB 尚待 Kobo／讀墨實機驗收。</p><div id="comparison"></div><p>完整版 TTF 保留上游完整字集。網站 WOFF2 僅含樣張、代表字與可用輸入字元。漢字一格、英數半格與縱中橫由本頁 CSS 套用。</p>
 <div class="tablewrap"><table><thead><tr><th>字重</th><th>網站子集 WOFF2</th><th>完整 TTF（下載包）</th></tr></thead><tbody id="files"></tbody></table></div>
 <p id="fullNote"></p><a href="preview/OFL.txt">Adobe 歸屬與 OFL 1.1</a></section></main>
-<script src="preview/fonts.js"></script><script src="preview/results.js"></script><script src="preview/app.js"></script></html>
+<script src="preview/fonts.js"></script><script src="preview/results.js"></script><script src="preview/app.js"></script><script type="module" src="export/ui.js"></script></html>
