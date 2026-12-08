@@ -1,12 +1,11 @@
 # 方序宋體｜Fangxu Serif TC
 
-[線上試字](https://mruran.github.io/fangxu-serif-tc/) · [下載 v0.1.0-rc.1](https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.0-rc.1) · [建置與二審](docs/fangxu-delivery.md) · [Kobo／讀墨試讀](docs/fangxu-reader-r1.md)
+[線上試字](https://mruran.github.io/fangxu-serif-tc/) · [下載正式版 v0.1.0](https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.0) · [建置與二審](docs/fangxu-delivery.md)
 
 方序宋體由 Adobe 思源宋體 TC 2.003R 衍生。保留完整繁中字集，提供可變 TTF、七個固定字重，以及橫／直排離線對照。這是宋體的排版實驗，不是仿宋重製。字型沿用 [SIL OFL 1.1](OFL.txt)，保留 Adobe 的版權與保留名稱聲明。
 
 - 只用正文：選靜態 Regular。需要多個字重或連續調整：選可變 TTF（250–900）。
 - 離線網頁 ZIP：解壓後用瀏覽器打開 `index.html`；只含展示用 WOFF2 子集，不是完整網頁字型。
-- EPUB3 試讀包：含橫／直排各一組靜態嵌字與無嵌字對照；已通過 EPUBCheck，Kobo／讀墨實機尚未驗收。
 
 | 從這裡開始 | 內容 |
 | --- | --- |
@@ -27,6 +26,6 @@
 
 第一輪只用 TC Regular 靜態 OTF。不拿縮小字集後的樣張檔去宣稱「同字集壓縮」。
 
-**前期基準** 已完成原版核對與 Chrome 的英數、注音及連續標點 A/B。四本 EPUB 已通過 EPUBCheck，待 Kobo、讀墨實機試讀。[舊版試讀紀錄](docs/reader-check.md)
+**驗收基準** 已完成原版核對及 Chrome 的英數、注音與連續標點對照。正式版沿用 RC1 的字型檔，已安裝 RC1 不需重裝。
 
 網站另有[靜態與 VF 的 Regular 對照](docs/web-regular.md)，共用上游原檔與同一組 CSS，以 12／16 px 分別驗收橫排、直排。該頁的圖片為本機建置產物，不提交至 Git。

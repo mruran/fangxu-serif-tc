@@ -94,7 +94,7 @@ for(const e of entries) {
   tr.insertCell().append(link('preview/fonts/'+e.tryWeb,e.tryBytes));
   const cell=tr.insertCell();
   const a=document.createElement('a');
-  a.href='https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0-rc.1/'+(!e.weight?'FangxuSerifTC-Variable-TTF.zip':e.weight===400?'FangxuSerifTC-Static-Regular-TTF.zip':'FangxuSerifTC-Static-7-Weights-TTF.zip');
+  a.href='https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.0/'+(!e.weight?'FangxuSerifTC-Variable-TTF.zip':e.weight===400?'FangxuSerifTC-Static-Regular-TTF.zip':'FangxuSerifTC-Static-7-Weights-TTF.zip');
   a.textContent=!e.weight?'可變版 ZIP':e.weight===400?'Regular ZIP':'七字重 ZIP';
   cell.append(a);
 }
