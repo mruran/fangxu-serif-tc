@@ -1,0 +1,59 @@
+{
+  "FangxuSerifTC-Bold.ttf": {
+    "bytes": 38400168,
+    "sha256": "668db577acfb984c3428937e4a7e4f2eb3fd00516c31b49dcc7e43f5fbd0096d",
+    "weight": 700,
+    "codepoints": 44779,
+    "glyphs": 65535
+  },
+  "FangxuSerifTC-ExtraLight.ttf": {
+    "bytes": 38400688,
+    "sha256": "9d9af1776572cf1aae38af6997914786018519573759b5668795f60a62cc59b1",
+    "weight": 250,
+    "codepoints": 44779,
+    "glyphs": 65535
+  },
+  "FangxuSerifTC-Heavy.ttf": {
+    "bytes": 38397076,
+    "sha256": "b929728d26dc02e9c49ae98b8d9de7eb89515a8c6eb9ad9e6b41ef7498864795",
+    "weight": 900,
+    "codepoints": 44779,
+    "glyphs": 65535
+  },
+  "FangxuSerifTC-Light.ttf": {
+    "bytes": 38394936,
+    "sha256": "3a8f6008bff2769b1381d01a1f9dbb9bb9479d13c340f187adf8d675ec2299f6",
+    "weight": 300,
+    "codepoints": 44779,
+    "glyphs": 65535
+  },
+  "FangxuSerifTC-Medium.ttf": {
+    "bytes": 38389936,
+    "sha256": "a8da4859c09b57b2b969d2b66b61ea05a57595ab3219b83f3bd489f0fda9028f",
+    "weight": 500,
+    "codepoints": 44779,
+    "glyphs": 65535
+  },
+  "FangxuSerifTC-Regular.ttf": {
+    "bytes": 38381136,
+    "sha256": "e1a260d986049e20a63ce8259a61e65ef7948e9fb27487f2225b553459cdad09",
+    "weight": 400,
+    "codepoints": 44779,
+    "glyphs": 65535
+  },
+  "FangxuSerifTC-SemiBold.ttf": {
+    "bytes": 38398304,
+    "sha256": "2ab6f23e6fe8e0608e6dcbc41ea771bd1a58d17c2bfbb4a00305aafec1a3bf6f",
+    "weight": 600,
+    "codepoints": 44779,
+    "glyphs": 65535
+  },
+  "FangxuSerifTC-VF.ttf": {
+    "bytes": 93538824,
+    "sha256": "bc292db5654bb475f2291a71c12ffa514f36969a220038b28863ee1ad4e70c8a",
+    "weight": null,
+    "codepoints": 44779,
+    "glyphs": 65535
+  },
+  "browser": "158.0.8127.108"
+}

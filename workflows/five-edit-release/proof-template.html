@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>方序宋體 v0.1.1・五字對照</title><style>/*fontfaces*/
+*{box-sizing:border-box}body{max-width:820px;margin:24px auto;padding:0 16px;background:#f7f5ee;color:#25362c;font:16px/1.6 system-ui}h1{font:600 28px serif}nav{display:flex;gap:12px;flex-wrap:wrap;padding:12px 0;border-block:1px solid #b9c0b6}select{font:inherit}section{display:flex;gap:8px}figure{flex:1;min-width:0;margin:12px 0;background:white;padding:10px}svg{display:block;width:100%;max-height:310px}p{margin:.5em 0}.original{color:#244f8a}.next{color:#ba513d}
+</style><main><h1>方序宋體 v0.1.1・五字對照</h1>
+<nav><label>比較 <select id="stage"><option value="Before">修前與發布版</option><option value="Approved">核准 OTF 與發布 TTF</option></select></label><label>字形 <select id="glyph"></select></label><label>字重 <select id="weight"></select></label><label>檢視 <select id="mode"><option value="side">並排</option><option value="over">疊圖</option></select></label><label>輪廓 <select id="zoom"><option value="1">全字</option><option value="2">兩倍放大</option></select></label></nav>
+<p id="key"></p><section id="samples"></section><div id="native"></div></main>
+<script>
+const paths=/*paths*/{}, $=id=>document.getElementById(id);
+for(const c of '〥䛐乄亖盶')$('glyph').add(new Option(c,c));for(const w of [250,300,400,500,600,700,900])$('weight').add(new Option(w,w));$('weight').value='400';
+function show(){
+const a=$('stage').value,c=$('glyph').value,w=$('weight').value,over=$('mode').value==='over',zoom=$('zoom').value==='2',label=a==='Before'?'五字修正前':'核准 OTF';
+$('key').textContent=over?'藍色為'+label+'，紅色為發布 TTF，重合處呈深色。':'兩欄使用相同原點與比例。';
+const svg=(items)=>'<svg aria-label="字形輪廓" viewBox="'+(zoom?'220 210 560 560':'-60 -60 1120 1120')+'"><g transform="translate(0 880) scale(1 -1)">'+items.map(([k,color])=>'<path d="'+paths[k][w][c]+'" fill="'+color+'" style="mix-blend-mode:multiply"/>').join('')+'</g></svg>';
+const before=[a,over?'#5694dc':'#26342d'],after=['Release',over?'#ec866d':'#26342d'];
+$('samples').innerHTML=over?'<figure><figcaption>輪廓疊圖</figcaption>'+svg([before,after])+'</figure>':'<figure><figcaption>'+label+'</figcaption>'+svg([before])+'</figure><figure><figcaption>發布 TTF</figcaption>'+svg([after])+'</figure>';
+$('native').innerHTML=[12,16].map(px=>'<p>'+px+' px　'+[a,'Release'].map(f=>'<span style="font-family:'+f+';font-weight:'+w+';font-size:'+px+'px">'+c+'</span>').join('　')+'</p>').join('');
+}document.querySelector('nav').onchange=show;show();
+</script></html>

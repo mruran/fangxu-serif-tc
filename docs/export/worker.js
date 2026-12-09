@@ -6,12 +6,19 @@ const fetchOK = async url => {
   if(!r.ok) throw Error('下載失敗（HTTP '+r.status+'）');
   return r;
 };
+async function readSource(url) {
+  const bytes = await (await fetchOK(url)).arrayBuffer();
+  const header = new Uint8Array(bytes,0,2);
+  if (header[0] !== 0x1f || header[1] !== 0x8b) return bytes;
+  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  return new Response(stream).arrayBuffer();
+}
 const status = text => self.postMessage({type:'status',text});
 self.onmessage = async ({data:{font, license, target, coords, local}}) => {
   try {
-    status(local?'核對你選取的完整來源 TTF…':'下載完整來源 TTF（約 60 MB）…');
+    status(local?'核對你選取的完整來源 TTF…':'下載完整來源 TTF（約 50 MB）…');
     let raw;
-    try { raw=local?await local.arrayBuffer():await (await fetchOK(font.url)).arrayBuffer(); }
+    try { raw=local?await local.arrayBuffer():await readSource(font.url); }
     catch { throw Error('無法下載完整版。可先從 Release 解壓可變 TTF，再在下方選取。'); }
     if (raw.byteLength!==font.bytes || await sha(raw)!==font.sha)
       throw Error('來源不符。請使用對應版本的完整可變 TTF，不是靜態版、OTF 或網站子集。');

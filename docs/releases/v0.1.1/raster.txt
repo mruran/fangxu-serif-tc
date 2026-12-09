@@ -1,0 +1,56 @@
+VF-250.txt
+250 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+250 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+250 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+VF-300.txt
+300 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+300 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+300 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+VF-400.txt
+400 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+400 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+400 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+VF-500.txt
+500 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+500 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+500 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+VF-600.txt
+600 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+600 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+600 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+VF-700.txt
+700 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+700 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+700 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+VF-900.txt
+900 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+900 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+900 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+static-250.txt
+250 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+250 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+250 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+static-300.txt
+300 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+300 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+300 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+static-400.txt
+400 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+400 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+400 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+static-500.txt
+500 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+500 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+500 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+static-600.txt
+600 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+600 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+600 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+static-700.txt
+700 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+700 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+700 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+static-900.txt
+900 px=12 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+900 px=16 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0
+900 px=48 glyphs=65535 maxEscaped=0 bitmapBoxEmptyDifferences=0 advanceDifferencesOver1of16px=0

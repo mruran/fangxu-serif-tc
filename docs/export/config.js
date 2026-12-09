@@ -2,9 +2,9 @@ export const configuration = {
   "fonts": {
     "fangxu": {
       "label": "方序宋體",
-      "url": "https://raw.githubusercontent.com/mruran/fangxu-serif-tc/fe412091048b9308fe09387ebd2c875225f01d62/FangxuSerifTC-VF.ttf",
-      "bytes": 59898484,
-      "sha": "6517e03bf002d05cafae06f65f5afbe020c2b9be758b587a242e4df9520f39bd"
+      "url": new URL("./Fangxu-VF-0.1.1.ttf.gz",import.meta.url).href,
+      "bytes": 93538824,
+      "sha": "bc292db5654bb475f2291a71c12ffa514f36969a220038b28863ee1ad4e70c8a"
     }
   },
   "axes": {
