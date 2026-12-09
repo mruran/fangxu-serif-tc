@@ -1,6 +1,6 @@
 # 方序宋體｜Fangxu Serif TC
 
-[線上試字](https://mruran.github.io/fangxu-serif-tc/) · [下載正式版 v0.1.1](https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.1) · [建置與二審](docs/fangxu-delivery.md)
+[千字文整頁樣張](https://mruran.github.io/fangxu-serif-tc/thousand/) · [線上試字](https://mruran.github.io/fangxu-serif-tc/) · [下載正式版 v0.1.1](https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.1) · [建置與二審](docs/fangxu-delivery.md)
 
 [五字修前修後與轉檔疊圖](docs/five-edits.html) · [四本《千字文》EPUB 與試讀清單](https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/Fangxu-0.1.1-EPUB.zip)
 
