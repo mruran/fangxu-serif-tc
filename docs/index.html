@@ -30,7 +30,18 @@
 <p id="export-status" role="status" aria-live="polite"></p>
 <p><a id="export-download" aria-describedby="export-previous" hidden>下載靜態 TTF ZIP</a> <span id="export-previous" role="status" hidden>這個檔案是先前的設定，不是目前選取的設定。</span></p>
 </section>
-<section id="downloads"><h2>我該下載哪一個？</h2><p><strong>只用一般正文</strong>，選靜態 Regular。靜態版一個字重一個檔，可以只下載一檔，也適合不支援可變字型的環境。</p><p><strong>需要多種粗細或 550 這類中間值</strong>，選可變版。一個檔即可在 250–900 之間連續調整。</p><p class="downloads"><a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/FangxuSerifTC-Static-Regular-TTF.zip">靜態 Regular</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/FangxuSerifTC-Static-7-Weights-TTF.zip">靜態七字重</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/FangxuSerifTC-Variable-TTF.zip">可變 TTF</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/FangxuSerifTC-Offline-Web.zip">離線試字頁</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/Fangxu-0.1.1-EPUB.zip">四本 EPUB 與真機清單</a></p><p><a href="https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.1">正式版 v0.1.1 與驗收說明</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/SHA256SUMS.txt">SHA-256 校驗</a></p><p>完整版 TTF 保留上游完整字集。網站 WOFF2 為試字用子集，包含常用繁體字、英數與標點。漢字一格、英數半格與縱中橫由本頁 CSS 套用。</p>
+<section id="downloads"><h2>我該下載哪一個？</h2>
+<p><strong>第一次安裝，建議先用靜態 Regular（標準字重 400）。</strong>適合閱讀與一般文件。<a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/FangxuSerifTC-Static-Regular-TTF.zip">下載 Regular TTF</a>，解壓縮 ZIP，取出 <code>FangxuSerifTC-Regular.ttf</code>。</p>
+<ul>
+<li><strong>Windows 電腦</strong>　對 TTF 檔按右鍵，選「安裝」，再到文書軟體的字型選單找「方序宋體」或「Fangxu Serif TC」。</li>
+<li><strong>Mac</strong>　按兩下 TTF 檔，在「字體簿」安裝，再回到使用的 App 選字體。</li>
+<li><strong>iPhone、iPad</strong>　先確認要使用的 App 支援自訂字體。若有「匯入字體」，直接選解壓後的 TTF；也可用支援匯入 TTF 的字體管理 App 安裝，供相容的文件 App 使用。</li>
+<li><strong>Android 手機、平板</strong>　先看閱讀或排版 App 是否有「匯入字型」功能，有的話選取解壓後的 TTF。更換整台裝置的系統字型則依品牌與機型而異。</li>
+</ul>
+<p><strong>文件需要粗體標題</strong>　下載<a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/FangxuSerifTC-Static-7-Weights-TTF.zip">靜態七字重</a>，可只安裝 Regular（正文）與 Bold（標題）。</p>
+<p><strong>設計排版要微調粗細</strong>　軟體支援可變字型時，選<a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/FangxuSerifTC-Variable-TTF.zip">可變 TTF</a>，一個檔案即可在 250–900 間調整。</p>
+<p>只想先看效果？<a href="thousand/">線上讀《千字文》</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/FangxuSerifTC-Offline-Web.zip">離線試字頁</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/Fangxu-0.1.1-EPUB.zip">Kobo／讀墨 EPUB 試讀包</a></p>
+<p><a href="https://github.com/mruran/fangxu-serif-tc/releases/tag/v0.1.1">正式版 v0.1.1 與驗收說明</a> · <a href="https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/SHA256SUMS.txt">SHA-256 校驗</a></p><p>完整版 TTF 保留上游完整字集。網站 WOFF2 為試字用子集，包含常用繁體字、英數與標點。漢字一格、英數半格與縱中橫由本頁 CSS 套用。</p>
 <div class="tablewrap"><table><thead><tr><th>字重</th><th>網站子集 WOFF2</th><th>完整 TTF（下載包）</th></tr></thead><tbody id="files"></tbody></table></div>
 <p id="fullNote"></p><a href="preview/OFL.txt">Adobe 歸屬與 OFL 1.1</a> · <a href="./CLDR-LICENSE.txt">試字字集來源授權</a></section></main>
 <script src="preview/fonts.js?v=0.1.1"></script><script src="preview/app.js?v=0.1.1"></script><script type="module" src="export/ui.js"></script></html>
