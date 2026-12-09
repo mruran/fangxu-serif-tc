@@ -1,0 +1,25 @@
+@font-face { font-family: Reference; src: url(reference-250.woff2); font-weight: 250; }
+@font-face { font-family: Reference; src: url(reference-300.woff2); font-weight: 300; }
+@font-face { font-family: Reference; src: url(reference-400.woff2); font-weight: 400; }
+@font-face { font-family: Reference; src: url(reference-500.woff2); font-weight: 500; }
+@font-face { font-family: Reference; src: url(reference-600.woff2); font-weight: 600; }
+@font-face { font-family: Reference; src: url(reference-700.woff2); font-weight: 700; }
+@font-face { font-family: Reference; src: url(reference-900.woff2); font-weight: 900; }
+@font-face { font-family: ReferenceVF; src: url(reference-VF.woff2); font-weight: 250 900; }
+.vf, #glyphs span:first-child { font-family: var(--left); }
+.st, #glyphs span:last-child { font-family: var(--right); }
+.head { z-index: 1; }
+.hint, #legend { font-size: .875rem; }
+.cell span { cursor: zoom-in; }
+.cell span:is(:hover,:focus-visible) { background: #f7e1ab; }
+dialog { width: min(92vw, 32rem); border: 1px solid #929789; border-radius: 8px; padding: 1rem; color: inherit; background: #fffefa; }
+dialog::backdrop { background: #1d291e80; }
+dialog header { justify-content: space-between; margin-bottom: 1rem; }
+dialog button { font: inherit; }
+#glyphs { display: flex; justify-content: space-evenly; margin-top: .75rem; background: white; isolation: isolate; }
+#glyphs span { font-size: clamp(72px, 22vw, 160px); font-weight: var(--w); font-synthesis: none; line-height: 1.4; }
+.vertical #glyphs span { writing-mode: vertical-rl; }
+#glyphs.overlay { display: grid; justify-content: center; }
+.overlay span { grid-area: 1 / 1; mix-blend-mode: multiply; }
+.overlay span:first-child { color: #2688ca; }
+.overlay span:last-child { color: #dd5757; }
