@@ -42,7 +42,7 @@ document.querySelector('nav').onchange = () => {
 function updateDetail() {
   const overlay = byId('view').value === 'overlay';
   glyphs.classList.toggle('overlay', overlay);
-  const [, , left, right] = modes[controls.compare.value];
+  const [, , left, right] = modes[dialog.dataset.compare];
   byId('legend').textContent = overlay ? '藍色為' + left + '，紅色為' + right + '，重合處呈深色。' : '左為' + left + '，右為' + right + '。';
 }
 byId('view').onchange = updateDetail;
@@ -58,15 +58,20 @@ for (const paragraph of document.querySelectorAll('.cell p')) {
   paragraph.replaceChildren(...letters);
 }
 const corpus = byId('text');
-corpus.onclick = event => {
-  const node = event.target.closest('.cell span');
+page.addEventListener('click', event => {
+  const node = event.target.closest('#five-edits button, .cell span');
   if (!node) return;
+  const mode = node.closest('#five-edits') && controls.compare.value === 'formats' ? 'static' : controls.compare.value;
+  const [left, right] = modes[mode];
+  dialog.dataset.compare = mode;
+  dialog.style.setProperty('--left', left);
+  dialog.style.setProperty('--right', right);
   node.focus({preventScroll:true});
   byId('detail-title').textContent = node.textContent + ' · 字重 ' + controls.weight.value;
   for (const span of glyphs.children) span.textContent = node.textContent;
   updateDetail();
   dialog.showModal();
-};
+});
 corpus.onkeydown = event => {
   const node = event.target.closest('.cell span');
   if (!node) return;

@@ -53,13 +53,14 @@ go.addEventListener('click',()=>{
     worker.onmessage=({data:d})=>{
       if(d.type==='status'){message.textContent=label+'：'+d.text;return;}
       if(d.type==='result'){
-        const next=URL.createObjectURL(new Blob([d.data],{type:'application/zip'}));
+        const zip=new Blob([d.data],{type:'application/zip'});
+        const next=URL.createObjectURL(zip);
         discard();
         blobURL=next;
         ready={target,coords};
         download.href=blobURL;
         download.download=d.info.name.replace(/\.ttf$/,'.zip');
-        download.textContent='下載靜態 TTF ZIP：'+label;
+        download.textContent='下載靜態 TTF ZIP：'+label+'（'+(zip.size / 1_000_000).toFixed(2)+' MB）';
         download.hidden=false;
         update();
         message.textContent='完成 '+label+'：'+d.info.codepoints.toLocaleString()+' 個碼位、'+d.info.uvs+' 筆異體序列。ZIP 含靜態 TTF 與 OFL。';

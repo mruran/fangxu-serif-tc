@@ -86,7 +86,7 @@ el('punctuation').addEventListener('click',()=>useSample(punctuationSample));
 el('reset').addEventListener('click',()=>useSample(FONT_DATA.sample));
 el('demo550').addEventListener('click',()=>{el('axis').value='550';render();});
 function link(path,bytes) {
-  const a=document.createElement('a');a.href=path;a.download='';a.textContent=bytes.toLocaleString()+' B';return a;
+  const a=document.createElement('a');a.href=path;a.download='';a.textContent=(bytes / 1_000_000).toFixed(2)+' MB';return a;
 }
 for(const e of entries) {
   const tr=el('files').insertRow();
@@ -95,7 +95,7 @@ for(const e of entries) {
   const cell=tr.insertCell();
   const a=document.createElement('a');
   a.href='https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.1/'+(!e.weight?'FangxuSerifTC-Variable-TTF.zip':e.weight===400?'FangxuSerifTC-Static-Regular-TTF.zip':'FangxuSerifTC-Static-7-Weights-TTF.zip');
-  a.textContent=!e.weight?'可變版 ZIP':e.weight===400?'Regular ZIP':'七字重 ZIP';
+  a.textContent=!e.weight?'可變版 ZIP（50.21 MB）':e.weight===400?'Regular ZIP（19.74 MB）':'七字重 ZIP（140.03 MB）';
   cell.append(a);
 }
 el('fullNote').textContent='七個靜態檔都由同一可變字型在對應字重產生。完整版請用 Release 下載。';

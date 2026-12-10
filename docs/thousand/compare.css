@@ -1,11 +1,11 @@
-@font-face { font-family: Reference; src: url(reference-250.woff2); font-weight: 250; }
-@font-face { font-family: Reference; src: url(reference-300.woff2); font-weight: 300; }
-@font-face { font-family: Reference; src: url(reference-400.woff2); font-weight: 400; }
-@font-face { font-family: Reference; src: url(reference-500.woff2); font-weight: 500; }
-@font-face { font-family: Reference; src: url(reference-600.woff2); font-weight: 600; }
-@font-face { font-family: Reference; src: url(reference-700.woff2); font-weight: 700; }
-@font-face { font-family: Reference; src: url(reference-900.woff2); font-weight: 900; }
-@font-face { font-family: ReferenceVF; src: url(reference-VF.woff2); font-weight: 250 900; }
+@font-face { font-family: Reference; src: url(reference-250.woff2?five); font-weight: 250; }
+@font-face { font-family: Reference; src: url(reference-300.woff2?five); font-weight: 300; }
+@font-face { font-family: Reference; src: url(reference-400.woff2?five); font-weight: 400; }
+@font-face { font-family: Reference; src: url(reference-500.woff2?five); font-weight: 500; }
+@font-face { font-family: Reference; src: url(reference-600.woff2?five); font-weight: 600; }
+@font-face { font-family: Reference; src: url(reference-700.woff2?five); font-weight: 700; }
+@font-face { font-family: Reference; src: url(reference-900.woff2?five); font-weight: 900; }
+@font-face { font-family: ReferenceVF; src: url(reference-VF.woff2?five); font-weight: 250 900; }
 .vf, #glyphs span:first-child { font-family: var(--left); }
 .st, #glyphs span:last-child { font-family: var(--right); }
 .head { z-index: 1; }
@@ -23,3 +23,7 @@ dialog button { font: inherit; }
 .overlay span { grid-area: 1 / 1; mix-blend-mode: multiply; }
 .overlay span:first-child { color: #2688ca; }
 .overlay span:last-child { color: #dd5757; }
+
+#five-edits { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
+#five-edits button { min-width: 2.75rem; min-height: 2.75rem; font: var(--w) 1.5rem Static, serif; color: inherit; background: #fffefa; border: 1px solid #aab4a7; border-radius: .3rem; cursor: zoom-in; }
+#five-edits button:is(:hover,:focus-visible) { background: #f7e1ab; }
