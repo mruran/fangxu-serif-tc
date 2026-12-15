@@ -2,9 +2,9 @@ export const configuration = {
   "fonts": {
     "fangxu": {
       "label": "方序宋體",
-      "url": new URL("./Fangxu-VF-0.1.1.ttf.gz",import.meta.url).href,
-      "bytes": 93538824,
-      "sha": "bc292db5654bb475f2291a71c12ffa514f36969a220038b28863ee1ad4e70c8a"
+      "url": new URL("./Fangxu-VF-0.1.2.ttf.gz",import.meta.url).href,
+      "bytes": 93206104,
+      "sha": "7d1777a10c67bc44e9b141afb80f241d516e07577ed19c9a3fdf630cdb270394"
     }
   },
   "axes": {
