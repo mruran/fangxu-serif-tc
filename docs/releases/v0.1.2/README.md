@@ -6,6 +6,8 @@
 - [離線試字與五字疊圖 · 12.84 MB](https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.2/FangxuSerifTC-Offline-Web.zip) · [線上比較](https://mruran.github.io/fangxu-serif-tc/five-edits.html)
 - [SHA-256 校驗](https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.2/SHA256SUMS.txt)
 
-四本 EPUB 共用同一千字正文與「五字核對」章。嵌字本取自本次發布的 Regular TTF。EPUBCheck 5.4.0 四本均為零錯誤、零警告；本批 Kobo、讀墨真機待測。字型源自 Adobe 思源宋體 TC 2.003R，採 SIL OFL 1.1。
+四本 EPUB 共用同一千字正文與「五字核對」章。嵌字本取自本次發布的 Regular TTF。EPUBCheck 5.4.0 四本均為零錯誤、零警告。字型源自 Adobe 思源宋體 TC 2.003R，採 SIL OFL 1.1。
+
+依使用者實測回報，v0.1.2《千字文》橫排、直排各有嵌字與不嵌字兩版，四本 EPUB 均通過 Kobo 與讀墨真機驗收。
 
 [千字文與五字對照](https://mruran.github.io/fangxu-serif-tc/thousand/) · [安裝指引](https://mruran.github.io/fangxu-serif-tc/#downloads)

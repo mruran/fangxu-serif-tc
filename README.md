@@ -6,7 +6,9 @@
 
 [Regular TTF（19.55 MB）](https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.2/FangxuSerifTC-Static-Regular-TTF.zip) · [靜態七字重（138.64 MB）](https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.2/FangxuSerifTC-Static-7-Weights-TTF.zip) · [可變 TTF（49.90 MB）](https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.2/FangxuSerifTC-Variable-TTF.zip) · [離線試字頁（12.84 MB）](https://github.com/mruran/fangxu-serif-tc/releases/download/v0.1.2/FangxuSerifTC-Offline-Web.zip)
 
-v0.1.2 將可變 TTF 從 93.54 MB 縮至 93.21 MB，保留完整字集與七個靜態字重。沿用「〥、䛐、乄、亖、盶」五字定稿。四本 EPUB 已通過 EPUBCheck 5.4.0，本批 Kobo、讀墨真機待測。
+v0.1.2 將可變 TTF 從 93.54 MB 縮至 93.21 MB，保留完整字集與七個靜態字重。沿用「〥、䛐、乄、亖、盶」五字定稿。四本 EPUB 已通過 EPUBCheck 5.4.0。
+
+依使用者實測回報，v0.1.2《千字文》橫排、直排各有嵌字與不嵌字兩版，四本 EPUB 均通過 Kobo 與讀墨真機驗收。
 
 方序宋體由 Adobe 思源宋體 TC 2.003R 衍生。保留完整繁中字集，提供可變 TTF、七個固定字重，以及橫／直排離線對照。這是宋體的排版實驗，不是仿宋重製。字型沿用 [SIL OFL 1.1](OFL.txt)，保留 Adobe 的版權與保留名稱聲明。
 
